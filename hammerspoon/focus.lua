@@ -45,7 +45,7 @@ hs.hotkey.bind(hyper,  "R", function()
 end)
 
 hs.hotkey.bind(hyper,  "space", function()
-  hs.application.launchOrFocus('Warp')
+  hs.application.launchOrFocus('Rex')
 end)
 
 hs.hotkey.bind(hyper, "I", function()

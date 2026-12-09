@@ -7,6 +7,9 @@ hypertab = {"ctrl", "alt", "cmd", "tab"}
 -- Home directory where lua code is stored
 cwd = os.getenv("HOME") .. "/.hammerspoon/"
 
+require('hs.ipc')
+-- hs.ipc.cliInstall("/opt/homebrew")
+
 -- Toggle modules here
 require('position')
 require('focus')
